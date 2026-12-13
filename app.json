@@ -39,7 +39,7 @@
         },
         "DB_NAME":{ 
             "description":"Your Mongo DB Database Name ",
-            "value": "",
+            "value": "AutoRenameBot",
             "required": false
         },
         "START_PIC": {
