@@ -31,7 +31,7 @@ class Config(object):
     OWNER_ID = int(os.environ.get("OWNER_ID", "8097361754"))
     SUPPORT_CHAT = int(os.environ.get("SUPPORT_CHAT", "-1005899643072"))
     LOG_CHANNEL = int(os.environ.get("LOG_CHANNEL", "-1005987681186"))
-    FSUB_PIC = os.environ.get("FSUB_PIC", "")
+    FSUB_PIC = os.environ.get("FSUB_PIC", "-1005779271068")
     BOT_USERNAME = os.environ.get("BOT_USERNAME", "@AUTORENAME8BOT")
     LEADERBOARD_DELETE_TIMER = 30
     # wes response configuration     
