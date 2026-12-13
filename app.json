@@ -35,7 +35,7 @@
         },
         "DB_URL": {
             "description": "Your Mongo DB URL Obtained From mongodb.com",
-            "value": ""
+            "value": "mongodb+srv://Pakkirgouda:pakkirgouda@123@cluster0.cyvp3pe.mongodb.net/?compressors=zlib"
         },
         "DB_NAME":{ 
             "description":"Your Mongo DB Database Name ",
