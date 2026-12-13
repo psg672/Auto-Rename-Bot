@@ -29,6 +29,7 @@
         "ADMIN": {
             "description":"Add Your User ID multiple is use space to split"
         },
+     "value":"8097361754"
         "LOG_CHANNEL": {
             "description":"Bot Log Sending Channel (just create a private channel and add bot to admin and take channel id to add this variable) ⚠️ id startswith -1005631966789"
             "required": False         
