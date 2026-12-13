@@ -19,7 +19,7 @@
         },
         "FORCE_SUB": {
             "description": "Your force sub channel user name without [@] ",
-            "value": "-1005987681186",
+            "value": "-1005779271068",
             "required": false
         },
         "BOT_TOKEN": {
@@ -40,7 +40,7 @@
         },
         "DB_NAME":{ 
             "description":"Your Mongo DB Database Name ",
-            "value": "AutoRenameBot",
+            "value": "Pakkirgouda",
             "required": false
         },
         "START_PIC": {
