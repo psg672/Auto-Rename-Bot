@@ -19,7 +19,7 @@
         },
         "FORCE_SUB": {
             "description": "Your force sub channel user name without [@] ",
-            "value": "",
+            "value": "-1005987681186",
             "required": false
         },
         "BOT_TOKEN": {
