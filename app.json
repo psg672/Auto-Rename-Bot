@@ -20,11 +20,11 @@
         "FORCE_SUB": {
             "description": "Your force sub channel user name without [@] ",
             "value": "",
-            "required": false 
+            "required": false
         },
         "BOT_TOKEN": {
             "description": "Your Bot Token From @BotFather",
-            "value": ""
+            "value": "9277320088:AAEhocguDUkM0engDAAN4_ThIr0UqSkSAAc"
         },
         "ADMIN": {
             "description":"Add Your User ID multiple is use space to split"
