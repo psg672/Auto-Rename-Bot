@@ -19,7 +19,7 @@ class Config(object):
 
     # database config
     DB_NAME = os.environ.get("DB_NAME", "RexBots")     
-    DB_URL  = os.environ.get("DB_URL", "")
+    DB_URL  = os.environ.get("DB_URL", "mongodb+srv://Pakkirgouda:pakkirgouda@123@cluster0.cyvp3pe.mongodb.net/?compressors=zlib")
  
     # other configs
     ADMIN_URL = "https://t.me/adityaabhinav"
