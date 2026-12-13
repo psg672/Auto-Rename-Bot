@@ -12,13 +12,13 @@ id_pattern = re.compile(r'^.\d+$')
 # --
 class Config(object):
     # pyro client config
-    API_ID    = os.environ.get("API_ID", "")
-    API_HASH  = os.environ.get("API_HASH", "")
-    BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+    API_ID    = os.environ.get("API_ID", "38877165")
+    API_HASH  = os.environ.get("API_HASH", "7b4223da1f0741a6510901da67e3bed4")
+    BOT_TOKEN = os.environ.get("BOT_TOKEN", "9005907972:AAGg-TAFr6VA2aO8ewPJr33Gxycp4FUt0dQ")
     PORT = os.environ.get("PORT", "8980")
 
     # database config
-    DB_NAME = os.environ.get("DB_NAME", "RexBots")     
+    DB_NAME = os.environ.get("DB_NAME", "Pakkirgouda")     
     DB_URL  = os.environ.get("DB_URL", "mongodb+srv://Pakkirgouda:pakkirgouda@123@cluster0.cyvp3pe.mongodb.net/?compressors=zlib")
  
     # other configs
@@ -28,9 +28,9 @@ class Config(object):
     BOT_UPTIME  = time.time()
     START_PIC   = os.environ.get("START_PIC", "https://ibb.co/Cs0zsrCn")
     LEADERBOARD_PIC = os.environ.get("LEADERBOARD_PIC", "https://ibb.co/RGx4RmDg")
-    OWNER_ID = int(os.environ.get("OWNER_ID", "6701907262"))
+    OWNER_ID = int(os.environ.get("OWNER_ID", "8097361754"))
     SUPPORT_CHAT = int(os.environ.get("SUPPORT_CHAT", "-1002871570975"))
-    LOG_CHANNEL = int(os.environ.get("LOG_CHANNEL", ""))
+    LOG_CHANNEL = int(os.environ.get("LOG_CHANNEL", "-1005987681186"))
     FSUB_PIC = os.environ.get("FSUB_PIC", "")
     BOT_USERNAME = os.environ.get("BOT_USERNAME", "")
     LEADERBOARD_DELETE_TIMER = 30
