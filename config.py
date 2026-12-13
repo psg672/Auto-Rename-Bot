@@ -22,7 +22,7 @@ class Config(object):
     DB_URL  = os.environ.get("DB_URL", "mongodb+srv://Pakkirgouda:pakkirgouda@123@cluster0.cyvp3pe.mongodb.net/?compressors=zlib")
  
     # other configs
-    ADMIN_URL = "https://t.me/adityaabhinav"
+    ADMIN_URL = "http://t.me/PSG4201"
     DUMP_CHANNEL = os.environ.get("DUMP_CHANNEL", "-1002257657458")
     DUMP = True
     BOT_UPTIME  = time.time()
